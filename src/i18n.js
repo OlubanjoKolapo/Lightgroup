@@ -45,7 +45,8 @@ export const dict = {
     "how.v.gateway": "LoRa gateway",
     "how.v.cloud": "Cloud",
     "how.v.team": "Your team",
-    "how.v.alert": "Pressure low · WH‑07",
+    "how.v.alert": "Pressure low",
+    "how.v.alertSub": "WH‑07 · just now",
 
     "plat.title": "One team, from sensor to software.",
     "plat.sub": "Five disciplines designed together, so nothing gets lost between vendors.",
@@ -237,7 +238,8 @@ export const dict = {
     "how.v.gateway": "Passerelle LoRa",
     "how.v.cloud": "Cloud",
     "how.v.team": "Vos équipes",
-    "how.v.alert": "Pression basse · WH‑07",
+    "how.v.alert": "Pression basse",
+    "how.v.alertSub": "WH‑07 · à l’instant",
 
     "plat.title": "Une seule équipe, du capteur au logiciel.",
     "plat.sub": "Cinq métiers conçus ensemble, pour que rien ne se perde entre les fournisseurs.",

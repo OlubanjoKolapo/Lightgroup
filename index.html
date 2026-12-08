@@ -8,6 +8,12 @@
   <meta name="theme-color" content="#ffffff" />
   <meta property="og:title" content="Light Group — Industrial IoT for Africa" />
   <meta property="og:description" content="Solving Africa’s problems through IoT." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Bring every asset into the light: a white model of an oil field connected by LoRa." />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <script>
     // Pick the language before first paint so there is no flash of the wrong copy.
@@ -54,7 +60,7 @@
           <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
           <button type="button" data-lang-btn="fr" aria-pressed="false">FR</button>
         </div>
-        <a class="btn btn--dark btn--sm nav__cta" href="#contact" data-magnetic><span class="btn__dot"></span><span data-i18n="nav.cta">Start a project</span></a>
+        <a class="btn btn--dark btn--sm nav__cta" href="#contact" data-magnetic><span data-i18n="nav.cta">Start a project</span></a>
         <button class="nav__burger" type="button" aria-expanded="false" aria-controls="sheet" data-i18n-aria="nav.menu" aria-label="Menu"><span></span><span></span></button>
       </div>
     </div>
@@ -78,17 +84,17 @@
         <canvas id="heroScene"></canvas>
       </div>
       <div class="hero__content wrap">
-        <p class="chip"><span class="chip__dot"></span><span data-i18n="hero.chip">IoT · LoRa · Cloud · Software</span></p>
+        <p class="chip"><span data-i18n="hero.chip">IoT · LoRa · Cloud · Software</span></p>
         <h1 class="display hero__title" data-i18n-html="hero.title" data-split>Bring every asset <br>into the <span class="lit">light</span>.</h1>
         <p class="lead hero__sub" data-i18n="hero.sub">Light Group builds IoT systems that let oil &amp; gas, energy and industrial operators across Africa see their wells, pipelines and tanks in real time.</p>
         <div class="hero__ctas">
-          <a class="btn btn--dark" href="#contact" data-magnetic><span class="btn__dot"></span><span data-i18n="hero.cta1">Start a project</span></a>
+          <a class="btn btn--dark" href="#contact" data-magnetic><span data-i18n="hero.cta1">Start a project</span></a>
           <a class="btn btn--ghost" href="#demo"><span data-i18n="hero.cta2">See it work</span><svg class="btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg></a>
         </div>
       </div>
       <div class="hero__foot wrap">
         <div class="ticker" aria-hidden="true">
-          <span class="ticker__label mono"><i class="live"></i><span data-i18n="hero.feed">Simulated feed</span></span>
+          <span class="ticker__label mono"><span data-i18n="hero.feed">Simulated feed</span></span>
           <div class="ticker__track"><div class="ticker__row code" id="ticker"></div></div>
         </div>
         <p class="hero__hint mono"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="2.5"/><circle cx="10" cy="10" r="6" fill="none"/><circle cx="10" cy="10" r="9" fill="none" opacity=".5"/></svg><span data-i18n="hero.hint" data-hint>Click the field to send a signal</span><span class="hero__note" data-i18n="hero.mapnote">Illustrative field model</span></p>
@@ -143,18 +149,26 @@
               </g>
               <!-- Dashboard / phone -->
               <g class="node node--team" transform="translate(472 262)">
-                <rect x="-62" y="0" width="124" height="138" rx="14" class="fill-paper stroke"/>
-                <polyline points="-46,96 -30,88 -14,92 2,70 18,76 34,52 46,58" class="chart"/>
-                <line x1="-46" y1="110" x2="46" y2="110" class="stroke faint"/>
-                <g class="alert"><rect x="-52" y="12" width="104" height="30" rx="8"/><circle cx="-38" cy="27" r="4"/><text x="-28" y="31" data-i18n="how.v.alert">Pressure low · WH‑07</text></g>
+                <rect x="-66" y="0" width="132" height="138" rx="14" class="fill-paper stroke"/>
+                <line x1="-50" y1="96" x2="50" y2="96" class="limit"/>
+                <polyline points="-50,76 -34,72 -18,77 -2,71 14,74 30,86 46,104" class="chart"/>
+                <line x1="-50" y1="120" x2="50" y2="120" class="stroke faint"/>
+                <g class="alert">
+                  <path d="M-45 15.5 L-37.8 28.5 H-52.2 Z" class="alert__icon"/>
+                  <path d="M-45 20.2 V24" class="alert__mark"/><circle cx="-45" cy="26.3" r=".9" class="alert__dot"/>
+                  <text x="-31" y="23" class="alert__t" data-i18n="how.v.alert">Pressure low</text>
+                  <text x="-31" y="37" class="alert__s" data-i18n="how.v.alertSub">WH‑07 · just now</text>
+                  <line x1="-50" y1="50" x2="50" y2="50" class="stroke faint"/>
+                  <circle cx="46" cy="104" r="3.2" class="alert__end"/>
+                </g>
               </g>
               <!-- Links -->
               <path id="l1" d="M98 268 Q 190 170 290 144" class="link"/>
               <path id="l2" d="M290 144 Q 380 80 458 112" class="link"/>
-              <path id="l3" d="M482 146 Q 500 200 476 262" class="link"/>
+              <path id="l3" d="M482 146 Q 500 200 472 262" class="link"/>
               <path d="M98 268 Q 190 170 290 144" class="link-on l1"/>
               <path d="M290 144 Q 380 80 458 112" class="link-on l2"/>
-              <path d="M482 146 Q 500 200 476 262" class="link-on l3"/>
+              <path d="M482 146 Q 500 200 472 262" class="link-on l3"/>
               <circle r="5" class="packet" id="packet"/>
               <!-- Labels -->
               <g class="labels">
@@ -204,7 +218,7 @@
       <div class="bento">
         <article class="tile tile--iot" data-tilt>
           <div class="tile__viz iot" aria-hidden="true">
-            <div class="iot__head"><span class="iot__dev"><svg viewBox="0 0 24 24"><rect x="6" y="8" width="12" height="13" rx="3"/><path d="M14 8V3"/><circle cx="14" cy="3" r="1.2"/></svg><b class="code">WH‑07</b><span class="mono">LoRaWAN · EU868</span></span><span class="mono iot__live"><i class="live"></i><span data-i18n="hero.feed">Simulated feed</span></span></div>
+            <div class="iot__head"><span class="iot__dev"><svg viewBox="0 0 24 24"><rect x="6" y="8" width="12" height="13" rx="3"/><path d="M14 8V3"/><circle cx="14" cy="3" r="1.2"/></svg><b class="code">WH‑07</b><span class="mono">LoRaWAN · EU868</span></span><span class="mono iot__live"><span data-i18n="hero.feed">Simulated feed</span></span></div>
             <div class="iot__rows">
             <div class="iot__row"><span data-i18n="plat.iot.p">Pressure</span><canvas data-spark="p"></canvas><b class="mono" data-val="p">182.4</b><i class="mono">bar</i></div>
             <div class="iot__row"><span data-i18n="plat.iot.l">Tank level</span><canvas data-spark="l"></canvas><b class="mono" data-val="l">73.1</b><i class="mono">%</i></div>
@@ -346,11 +360,11 @@
         <div class="console__bar">
           <div class="console__title">
             <span class="console__field mono" data-i18n="demo.field">Field · Block 7</span>
-            <span class="status" id="cStatus"><i></i><span data-i18n="demo.status.ok">All systems normal</span></span>
+            <span class="status" id="cStatus"><i aria-hidden="true"></i><span data-i18n="demo.status.ok">All systems normal</span></span>
           </div>
           <span class="console__sim mono" data-i18n="demo.label">Simulation · illustrative data</span>
           <div class="console__actions">
-            <button class="btn btn--alarm btn--sm" type="button" id="cTrigger"><span class="btn__dot"></span><span data-i18n="demo.trigger">Trigger a leak</span></button>
+            <button class="btn btn--dark btn--sm" type="button" id="cTrigger"><svg class="btn__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.3c0 0-4.1 4.6-4.1 7.6a4.1 4.1 0 0 0 8.2 0C12.1 6.9 8 2.3 8 2.3z"/></svg><span data-i18n="demo.trigger">Trigger a leak</span></button>
             <button class="btn btn--ghost btn--sm" type="button" id="cReset" disabled><span data-i18n="demo.reset">Reset</span></button>
           </div>
         </div>
@@ -359,7 +373,7 @@
           <div class="console__map">
             <svg id="fieldMap" viewBox="0 0 900 520" role="group" aria-label="Field map"></svg>
             <div class="toast" id="cToast" role="alert" hidden>
-              <i class="toast__icon"></i>
+              <i class="toast__icon" aria-hidden="true"></i>
               <div><b data-i18n="demo.alert.t">Pressure drop on PL‑3</b><p data-i18n="demo.alert.d">Between KP 12 and KP 14. Field crew notified by SMS.</p></div>
             </div>
           </div>
@@ -433,7 +447,7 @@
             </div>
             <div class="field2 field2--full"><label for="f-msg" data-i18n="form.msg">What do you need to monitor?</label><textarea id="f-msg" name="msg" rows="3" required data-i18n-ph="form.msg.ph"></textarea><p class="err" id="e-msg"></p></div>
             <div class="form__foot field2--full">
-              <button class="btn btn--dark" type="submit" data-magnetic><span class="btn__dot"></span><span data-i18n="form.send">Send request</span></button>
+              <button class="btn btn--dark" type="submit" data-magnetic><span data-i18n="form.send">Send request</span></button>
               <p class="form__note mono" data-i18n="form.note">Prototype: messages are not sent yet.</p>
             </div>
           </div>
